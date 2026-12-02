@@ -12,6 +12,9 @@ Run:
 ./build/debug/multi_threaded_tcp.exe
 ```
 
+`src/server.cpp`
+where you can find the server + client implementation
+
 Open two terminals: one to run the server and the other to connect as a client.
 
 Since the server supports multithreading, you can open additional terminals to connect multiple clients simultaneously.
