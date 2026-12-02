@@ -51,9 +51,13 @@ void handleClient(SOCKET clientSocket) {
 
         if (result > 0)
         {
+            std::cout << "---------------\n";
+            std::cout << "Client IP: " << clientIP << '\n';
             std::cout << "Received: " << result << " bytes\n";
+            std::cout << "Message: ";
             std::cout.write(recvbuf, result);
             std::cout << '\n';
+            std::cout << "---------------\n";
         }
         else if (result == 0)
         {
