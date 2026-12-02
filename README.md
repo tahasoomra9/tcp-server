@@ -3,7 +3,7 @@ A multi-threaded TCP Server
 
 Use following to run the project: 
 ```bash
-cmake --build --build
+cmake --build build
 ```
 
 
