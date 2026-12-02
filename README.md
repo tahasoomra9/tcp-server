@@ -26,8 +26,6 @@ ncat 127.0.0.1 3490
 ```
 and it will connect to server
 
-main file is currently `server.cpp` to check out the code 
-
 This project had so much to teach me. I learned a lot about socket programming, networking concepts, and how TCP servers actually work under the hood.
 
 I'd recommend everyone build a project like this at least once in their lifetime, entirely on their own, in complete caveman mode, back in the pre AI days, when ancient humans actually had to write code themselves xD 
