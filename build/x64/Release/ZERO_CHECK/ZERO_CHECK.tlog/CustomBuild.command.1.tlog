@@ -1,0 +1,10 @@
+^D:\WEB-DUMP\MULTI-THREADED-TCP\BUILD\CMAKEFILES\ABD10200704E2E11AA2E5123C40B82EB\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/web-dump/multi-threaded-tcp -BD:/web-dump/multi-threaded-tcp/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/web-dump/multi-threaded-tcp/build/MultiThreadedTcp.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

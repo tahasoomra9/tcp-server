@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/web-dump/multi-threaded-tcp/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
